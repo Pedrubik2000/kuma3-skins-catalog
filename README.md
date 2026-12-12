@@ -1,5 +1,7 @@
 # kuma3 Skins catalog
 
+**No longer maintained (December 2026).** This repository is archived: the last release keeps working, but it gets no updates.
+
 The skins you can download in [kuma3 Skins](https://github.com/Pedrubik2000/kuma3-skins) (open the app, then
 **Get more skins**). The app ships with the Anki skin only; everything here is downloaded on demand, and a skin you
 don't like is removed with ✕ in the picker. Your XP and streak stay either way: they live in your kuma3 collection.
